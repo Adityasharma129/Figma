@@ -1,4 +1,3 @@
-
 :root {
   --color-dark: #14120f;     
   --color-dark-2: #0d0c0a;
@@ -82,7 +81,7 @@ body {
 .hero-section {
   min-height: 90vh;
   background: linear-gradient(90deg, rgba(10,10,10,0.92) 0%, rgba(10,10,10,0.55) 45%, rgba(10,10,10,0.15) 100%),
-              url("/assets/images/banner/banner.jpg");
+              url("./banner.jpg");
   background-repeat: no-repeat;
 
   background-position: right center, center;
@@ -110,7 +109,7 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url('../images/banner/background.png'); /* apni watermark/pattern image ka path daalein */
+  background-image: url('./background.png'); /* apni watermark/pattern image ka path daalein */
   background-size: cover;
   background-position: center;
   opacity: 0.08;
@@ -275,7 +274,7 @@ height: 330px;
 }
 
 .emergency-box {
-    background: linear-gradient(rgb(10 10 10 / 0%), rgb(10 10 10 / 19%)), url(../images/Container.png);
+    background: linear-gradient(rgb(10 10 10 / 0%), rgb(10 10 10 / 19%)), url(./Container.png);
     background-size: cover;
     background-position: center;
     border-radius: 14px;
